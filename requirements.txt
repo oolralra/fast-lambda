@@ -1,0 +1,6 @@
+fastapi
+alembic
+sqlalchemy
+starlette
+mangum
+#uvicorn 대신 lambda
